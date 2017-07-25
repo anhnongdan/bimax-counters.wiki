@@ -1,3 +1,6 @@
++ Caution:
+ - For syslog-ng source -> 'network' with transport protocol (udp) at source need udp destination setting at destination to receive log.
+
 + On syslog server:
 
 /etc/syslog-ng/conf.d/*
